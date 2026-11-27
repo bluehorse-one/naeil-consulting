@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "pages": [
+    "index.html",
+    "faq.html",
+    "links.html"
+  ],
+  "checks": [
+    "metadata",
+    "local links and assets",
+    "navigation",
+    "anchors",
+    "no collection forms"
+  ]
+}
