@@ -1,0 +1,26 @@
+{
+  "result": "PASS",
+  "checks": [
+    {
+      "page": "index",
+      "width": 390,
+      "overflow": false,
+      "menu": "PASS",
+      "faq": "not applicable"
+    },
+    {
+      "page": "faq",
+      "width": 390,
+      "overflow": false,
+      "menu": "PASS",
+      "faq": "PASS"
+    },
+    {
+      "page": "links",
+      "width": 390,
+      "overflow": false,
+      "menu": "PASS",
+      "faq": "not applicable"
+    }
+  ]
+}
